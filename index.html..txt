@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طقم رمضان الفاخر - EXO SHOP 19</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Reem+Kufi:wght@400;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+emerald: { 800: '#064e3b', 900: '#022c22' },
+gold: { 400: '#fbbf24', 500: '#f59e0b', 600: '#d97706' },
+},
+fontFamily: { cairo: ['Cairo', 'sans-serif'], kufi: ['Reem Kufi', 'sans-serif'] },
+backgroundImage: { 'islamic-pattern': "url('https://www.transparenttextures.com/patterns/arabesca.png')" }
+}
+}
+}
+</script>
+
+<style>
+body { font-family: 'Cairo', sans-serif; }
+.smooth-scroll { scroll-behavior: smooth; }
+#success-modal { display: none; }
+</style>
+</head>
+<body class="bg-stone-50 text-gray-800 smooth-scroll">
+
+<!-- Navbar -->
+<nav class="bg-emerald-900 text-white py-3 sticky top-0 z-50 shadow-lg border-b-4 border-gold-500">
+<div class="container mx-auto px-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<img src="Gemini_Generated_Image_rd0kxzrd0kxzrd0k.jpg" alt="EXO SHOP 19" class="h-12 bg-white rounded px-2 py-1 shadow-md">
+</div>
+<a href="#order-form" class="bg-gold-500 hover:bg-gold-600 text-emerald-900 font-bold py-1 px-4 rounded-full transition duration-300">أطلب الآن</a>
+</div>
+</nav>
+
+<!-- Hero -->
+<header class="relative bg-emerald-800 text-white overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-islamic-pattern"></div>
+<div class="container mx-auto px-4 py-12 md:py-20 flex flex-col md:flex-row items-center relative z-20">
+<div class="md:w-1/2 text-center md:text-right mb-8 md:mb-0">
+<span class="bg-gold-500 text-emerald-900 px-3 py-1 rounded-full text-sm font-bold mb-4 inline-block">✨ طقم هدايا فاخر</span>
+<h1 class="text-4xl md:text-6xl font-bold font-kufi mb-4 leading-tight">فرحة رمضان <br><span class="text-gold-400">هدية تليق بمقام أحبابك</span></h1>
+<p class="text-lg text-gray-200 mb-8">طقم هدايا يحتوي على سجادة فاخرة، مصحف، عطر، <span class="text-gold-400 font-bold underline">وسبحة أنيقة</span>. بـ 1650 د.ج فقط.</p>
+<a href="#order-form" class="bg-gold-500 hover:bg-gold-600 text-emerald-900 text-xl font-bold py-4 px-10 rounded-lg shadow-lg inline-block transition transform hover:-translate-y-1">أطلب الآن</a>
+</div>
+<div class="md:w-1/2">
+<img src="6030574386911318180.jpg" alt="المنتج" class="rounded-2xl border-4 border-gold-500 shadow-2xl w-full max-w-lg mx-auto transform rotate-1 hover:rotate-0 transition duration-500">
+</div>
+</div>
+</header>
+
+<!-- Features -->
+<section class="py-16 bg-white">
+<div class="container mx-auto px-4 text-center">
+<h2 class="text-3xl font-bold text-emerald-900 mb-12 font-kufi">محتويات المجموعة</h2>
+<div class="grid grid-cols-2 lg:grid-cols-5 gap-4">
+<div class="p-4 border rounded-xl bg-stone-50"><i class="fas fa-pray text-gold-600 text-2xl mb-2"></i><h3 class="font-bold">سجادة فاخرة</h3></div>
+<div class="p-4 border rounded-xl bg-stone-50"><i class="fas fa-book-quran text-gold-600 text-2xl mb-2"></i><h3 class="font-bold">مصحف مذهب</h3></div>
+<div class="p-4 border rounded-xl bg-stone-50"><i class="fas fa-magic text-gold-600 text-2xl mb-2"></i><h3 class="font-bold">عطر مميز</h3></div>
+<div class="p-4 border rounded-xl bg-emerald-50 border-emerald-200"><i class="fas fa-beads text-emerald-700 text-2xl mb-2"></i><h3 class="font-bold text-emerald-900">سبحة أنيقة</h3></div>
+<div class="p-4 border rounded-xl bg-stone-50"><i class="fas fa-box-open text-gold-600 text-2xl mb-2"></i><h3 class="font-bold">علبة إهداء</h3></div>
+</div>
+</div>
+</section>
+
+<!-- Order Form -->
+<section id="order-form" class="py-16 bg-emerald-900 relative">
+<div class="absolute inset-0 opacity-10 bg-islamic-pattern"></div>
+<div class="container mx-auto px-4 relative z-10">
+<div class="max-w-xl mx-auto bg-white rounded-2xl shadow-2xl p-8">
+<h2 class="text-2xl font-bold text-center text-emerald-900 mb-6">املأ البيانات لإرسال طلبك</h2>
+<form id="main-form" class="space-y-4">
+<input type="text" id="cust-name" placeholder="الاسم الكامل" class="w-full p-3 border-2 rounded-lg outline-none" required>
+<input type="tel" id="cust-phone" placeholder="رقم الهاتف" class="w-full p-3 border-2 rounded-lg outline-none" required>
+<select id="cust-wilaya" class="w-full p-3 border-2 rounded-lg outline-none" required>
+<option value="">اختر الولاية</option>
+<option value="الجزائر">16- الجزائر</option>
+<option value="وهران">31- وهران</option>
+<option value="قسنطينة">25- قسنطينة</option>
+<option value="سطيف">19- سطيف</option>
+<option value="أخرى">ولاية أخرى...</option>
+</select>
+<input type="text" id="cust-address" placeholder="البلدية / العنوان" class="w-full p-3 border-2 rounded-lg outline-none" required>
+
+<div class="p-3 bg-gray-50 rounded-lg">
+<p class="font-bold mb-2 text-sm text-gray-600">اختر اللون:</p>
+<div class="flex flex-wrap gap-x-6 gap-y-2">
+<label><input type="radio" name="prod-color" value="أزرق" checked> أزرق</label>
+<label><input type="radio" name="prod-color" value="أحمر"> أحمر</label>
+<label><input type="radio" name="prod-color" value="أخضر"> أخضر</label>
+<label><input type="radio" name="prod-color" value="وردي"> وردي</label>
+<label><input type="radio" name="prod-color" value="أسود"> أسود</label>
+<label><input type="radio" name="prod-color" value="أبيض"> أبيض</label>
+<label><input type="radio" name="prod-color" value="رمادي"> رمادي</label>
+</div>
+</div>
+
+<button type="submit" id="submit-btn" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-lg shadow-lg transition">
+<span>إرسال الطلب الآن</span>
+</button>
+<p class="text-center text-xs text-gray-400">سيتم تخزين طلبك في Google Sheets</p>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Success Modal -->
+<div id="success-modal" class="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+<div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl">
+<div class="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4 text-4xl">
+<i class="fas fa-check"></i>
+</div>
+<h3 class="text-2xl font-bold text-emerald-900 mb-2">تم استلام طلبك!</h3>
+<p class="text-gray-600 mb-6">شكراً لثقتك بـ EXO SHOP 19. سنتصل بك قريباً.</p>
+<button onclick="document.getElementById('success-modal').style.display='none'" class="bg-emerald-600 text-white w-full py-3 rounded-lg font-bold">حسناً</button>
+</div>
+</div>
+
+<script>
+// الرابط الخاص بك من Google Apps Script
+const scriptURL = 'https://script.google.com/macros/s/AKfycbz-qxkfDuRb5FCgsCAWXrsecdbJAzZEhlDdtjBlut6OpVILynumL435E0Qn_P8ey6kc/exec';
+
+document.getElementById('main-form').addEventListener('submit', (e) => {
+e.preventDefault();
+const btn = document.getElementById('submit-btn');
+const originalText = btn.innerHTML;
+
+btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> جاري الحفظ...';
+btn.disabled = true;
+
+const orderData = {
+customerName: document.getElementById('cust-name').value,
+phone: document.getElementById('cust-phone').value,
+wilaya: document.getElementById('cust-wilaya').value,
+address: document.getElementById('cust-address').value,
+color: document.querySelector('input[name="prod-color"]:checked').value,
+price: "1650 DA"
+};
+
+fetch(scriptURL, {
+method: 'POST',
+mode: 'no-cors',
+cache: 'no-cache',
+headers: { 'Content-Type': 'application/json' },
+body: JSON.stringify(orderData)
+})
+.then(() => {
+document.getElementById('success-modal').style.display = 'flex';
+document.getElementById('main-form').reset();
+})
+.catch(error => {
+console.error('Error!', error.message);
+alert('حدث خطأ، يرجى المحاولة مرة أخرى.');
+})
+.finally(() => {
+btn.innerHTML = originalText;
+btn.disabled = false;
+});
+});
+</script>
+</body>
+</html>
